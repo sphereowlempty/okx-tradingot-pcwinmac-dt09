@@ -1,4 +1,4 @@
-# 
+# Ultimate okx trading bot templates for Mac OS | VIP okx trading bot templates for PC Windows. Featuring centralized exchange api and dex liquidity pools — optimized for maximum performance.
 
 
 
